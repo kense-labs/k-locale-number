@@ -11,5 +11,8 @@ fn main() {
 
     let zh = locale_number::format_number(123456, 4);
     assert(zh.ok && zh.digits == 6 && zh.separators == 1 && zh.total_len == 7);
+    assert(locale_number::number_diagnostic(0) == "ok");
+    assert(locale_number::number_diagnostic(1) == "invalid_grouping_size");
+    assert(locale_number::number_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
