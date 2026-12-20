@@ -1,4 +1,4 @@
-namespace core;
+namespace locale_number_core;
 
 fn group_count(digits: i64, grp: i64) -> i64 {
     if digits <= grp { return 0; }

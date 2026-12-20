@@ -1,7 +1,7 @@
 namespace locale_number;
 
 import std;
-import .internal.core;
+import .internal.locale_number_core;
 
 struct NumberFormat {
     ok:         bool = false,
@@ -24,8 +24,8 @@ fn format_number(value: i64, group_size: i64) -> NumberFormat {
     }
     let neg = value < 0;
     let abs_v = if neg { -value } else { value };
-    let d = core::digit_len(abs_v);
-    let seps = core::group_count(d, group_size);
+    let d = locale_number_core::digit_len(abs_v);
+    let seps = locale_number_core::group_count(d, group_size);
     let sign_len = if neg { 1 } else { 0 };
     return NumberFormat { ok: true, rc: 0, digits: d, separators: seps, total_len: sign_len + d + seps };
 }
