@@ -1,6 +1,6 @@
 # k-locale-number
 
-K1309 · 区域数字格式 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1309 · 区域数字格式 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 区域感知数字分组格式化器，支持按千分位（en/de）或万分位插入分组符并格式化负号与正整数。
 
@@ -11,7 +11,7 @@ K1309 · 区域数字格式 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import locale_number;`：
 
 ```sh
-k add kense-labs/k-locale-number --version "^0.1.0"
+k add kense-labs/k-locale-number --version "^0.1.1"
 k lock
 k audit
 ```
