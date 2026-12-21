@@ -11,14 +11,14 @@ struct NumberFormat {
     total_len:  i64  = 0,
 }
 
-fn number_diagnostic(rc: i64) -> const u8[:] {
+inline fn number_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_grouping_size"; }
     return "unknown_error";
 }
 
 // group_size: 3 (Western 1,000) or 4 (East Asian 1,0000)
-fn format_number(value: i64, group_size: i64) -> NumberFormat {
+inline fn format_number(value: i64, group_size: i64) -> NumberFormat {
     if group_size != 3 && group_size != 4 {
         return NumberFormat { ok: false, rc: 1, .. };
     }
